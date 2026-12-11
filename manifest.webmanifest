@@ -1,0 +1,16 @@
+{
+  "name": "TokoKita — Manajemen Toko",
+  "short_name": "TokoKita",
+  "description": "Kasir, stok, dan keuangan toko yang tetap jalan saat offline.",
+  "lang": "id",
+  "start_url": "./index.html#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8FAF9",
+  "theme_color": "#087F75",
+  "icons": [
+    { "src": "assets/brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/brand/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,28 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+id_rsa*
+
+# Cloudflare
+.wrangler/
+
+# Dependencies and build
+node_modules/
+dist/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor
+.vscode/
+
+# Backups
+*.bak
+*.backup
